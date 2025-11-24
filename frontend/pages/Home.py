@@ -5,7 +5,7 @@ from pathlib import Path
 from datetime import datetime
 import os
 import sys
-
+# Initial setup for Issue 2 - Home UI improvements
 # -----------------------------------------------------
 # FIX IMPORT PATH (allows import from project root)
 # -----------------------------------------------------
