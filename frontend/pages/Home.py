@@ -68,7 +68,7 @@ data = load_json()
 st.markdown(
     """
     <div class="hero fade-in" role="banner" aria-label="Home Hero Section">
-        <h1>💙 AI Wellness Coach</h1>
+        <h1>💙AI Wellness Habit Coach - Updated UI Test"</h1>
         <p>Personalized habit coaching — earn XP, build streaks, and get AI suggestions.</p>
     </div>
     """,
