@@ -1,0 +1,11 @@
+{
+  "friends": [],
+  "friend_requests": [
+    {
+      "from": "abhilash",
+      "to": "ram",
+      "time": "11:00 AM"
+    }
+  ],
+  "groups": []
+}

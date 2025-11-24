@@ -1,0 +1,42 @@
+{
+  "history": [
+    {
+      "goal": "improve sleep",
+      "mode": "Passive \u2014 suggestions",
+      "habits": [
+        "Write a 5-minute wind-down journal before bed",
+        "Reduce caffeine after 2PM",
+        "Go to bed at a fixed time each night"
+      ],
+      "schedule": {
+        "Write a 5-minute wind-down journal before bed": [
+          "Fri",
+          "Sun",
+          "Thu",
+          "Mon"
+        ],
+        "Reduce caffeine after 2PM": [
+          "Fri",
+          "Thu",
+          "Tue"
+        ],
+        "Go to bed at a fixed time each night": [
+          "Tue",
+          "Thu",
+          "Sun",
+          "Mon"
+        ]
+      },
+      "trace": [
+        "1) Received goal: 'improve sleep'",
+        "2) Classified goal as category: sleep",
+        "3) Retrieved templates and constraints for the category",
+        "4) Mode selected: Passive \u2014 suggestions \u2014 adjusting difficulty and frequency",
+        "5) Applying LangGraph micro-policy: break goals into small daily habits",
+        "6) Using randomness seed for schedule diversity",
+        "7) Emitting habit suggestions and weekly schedule"
+      ],
+      "time": "2025-11-20T14:33:32.644280"
+    }
+  ]
+}

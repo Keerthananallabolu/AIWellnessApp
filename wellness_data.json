@@ -1,0 +1,31 @@
+{
+  "users": {},
+  "groups": {},
+  "messages": [],
+  "habits": [
+    {
+      "name": "drink water",
+      "frequency": "Daily",
+      "history": [
+        "2025-11-20"
+      ]
+    },
+    {
+      "name": "study",
+      "frequency": "Daily",
+      "history": [
+        "2025-11-20"
+      ]
+    },
+    {
+      "name": "walking",
+      "frequency": "Daily",
+      "history": [
+        "2025-11-20"
+      ]
+    }
+  ],
+  "xp": 30,
+  "streak": 1,
+  "last_done": "2025-11-20"
+}

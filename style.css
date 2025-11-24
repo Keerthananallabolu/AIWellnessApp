@@ -1,0 +1,162 @@
+/* ----------------------------------------------------
+   GLOBAL STYLES
+---------------------------------------------------- */
+body, html {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+    background: #f7f9fc !important;
+    color: #1f1f1f;
+}
+
+/* Smooth fade */
+.fade-in {
+    animation: fadeIn 0.7s ease-in-out;
+}
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(5px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ----------------------------------------------------
+   HERO HEADER
+---------------------------------------------------- */
+.hero {
+    padding: 20px 10px;
+    margin-bottom: 20px;
+    text-align: left;
+}
+.hero h1 {
+    font-size: 2.4rem;
+    font-weight: 700;
+}
+.hero p {
+    font-size: 1.1rem;
+    opacity: 0.7;
+}
+
+/* ----------------------------------------------------
+   CARDS (Clickable sections)
+---------------------------------------------------- */
+.card {
+    padding: 18px;
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+    transition: 0.2s ease-in-out;
+    margin-bottom: 20px;
+}
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.12);
+    cursor: pointer;
+}
+
+/* ----------------------------------------------------
+   XP RING
+---------------------------------------------------- */
+.xp-ring {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    background: conic-gradient(
+        #4a90e2 calc(var(--xp) * 1%),
+        #e6e6e6 calc(var(--xp) * 1%)
+    );
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+}
+.xp-ring .inner {
+    width: 100px;
+    height: 100px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+
+/* ----------------------------------------------------
+   INPUTS & BUTTONS
+---------------------------------------------------- */
+input[type="text"], textarea {
+    border-radius: 10px !important;
+    border: 1px solid #d0d2d5;
+    padding: 8px 10px;
+    background: #f0f2f5 !important;
+}
+button {
+    border-radius: 10px !important;
+    padding: 8px 14px !important;
+}
+
+/* ----------------------------------------------------
+   SOCIAL CARDS
+---------------------------------------------------- */
+.social-card {
+    padding: 12px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.07);
+}
+
+/* ----------------------------------------------------
+   SIDEBAR STYLE
+---------------------------------------------------- */
+section[data-testid="stSidebar"] {
+    background-color: #f3f5fa !important;
+    padding-top: 20px;
+}
+section[data-testid="stSidebar"] .css-1vencpc {
+    color: #333 !important;
+}
+
+/* ----------------------------------------------------
+   MOBILE RESPONSIVENESS
+---------------------------------------------------- */
+@media (max-width: 820px) {
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+    .card {
+        padding: 14px;
+    }
+    .xp-ring {
+        width: 120px;
+        height: 120px;
+    }
+    .xp-ring .inner {
+        width: 90px;
+        height: 90px;
+        font-size: 1.1rem;
+    }
+}
+/* ---------------------------------------------
+   CHAT BUBBLES
+--------------------------------------------- */
+.bubble-me {
+    margin: 8px 0;
+    padding: 10px 14px;
+    background: #d1ecff;
+    border-radius: 12px;
+    max-width: 65%;
+    margin-left: auto;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+.bubble-them {
+    margin: 8px 0;
+    padding: 10px 14px;
+    background: #ffffff;
+    border-radius: 12px;
+    max-width: 65%;
+    margin-right: auto;
+    border: 1px solid #e6e6e6;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+.time {
+    font-size: 0.7rem;
+    opacity: 0.5;
+    margin-top: 2px;
+}
